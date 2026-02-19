@@ -1,0 +1,16 @@
+numpy
+pandas
+opencv-python
+Pillow
+matplotlib
+seaborn
+tqdm
+torch
+super-gradients
+supervision
+scikit-learn
+scikit-multilearn
+funcy
+empatches
+moviepy
+natsort

@@ -1,22 +1,46 @@
-# Large binaries
+# Large binaries & data
 *.zip
 *.bmp
 *.mat
 *.pickle
 *.pkl
+*.jpg
+*.jpeg
+# Keep assets/banner.png (negated below)
+*.png
+!assets/banner.png
+*.mp4
+*.avi
 
 # Python
 __pycache__/
 *.pyc
 *.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
 
 # Windows artifacts
 Thumbs.db
 desktop.ini
 *:Zone.Identifier
 
+# macOS
+.DS_Store
+
 # IDE
 .idea/
 .vscode/
 *.swp
+*.swo
+*~
 
+# Jupyter
+.ipynb_checkpoints/
